@@ -18,3 +18,7 @@ Containment: minimize Jupyter notebook source and move longer code into .py file
 
 ### Sync local source code with Colab
 Use Github as intermediate. 
+
+### pickle fails to read feature files
+_ModuleNotFoundError: No module named 'pandas.indexes'_ is issued due to different python version with incompatible pickle formats. Especially, Catalyst uses another python version than Colab.
+A possible but not yet implemented containment can be a neutral file format with possible impact on size and performance. May be a tensorflow format would be a solution as it should be performance optimized for tensorflow.
