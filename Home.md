@@ -1,4 +1,4 @@
-Welcome to the FollowUpward wiki!
+# Welcome to the FollowUpward wiki!
 
 This is a simple learning project for machine learning creating a crypto application in Python 3
 
