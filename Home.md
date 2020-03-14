@@ -2,11 +2,4 @@ Welcome to the FollowUpward wiki!
 
 # This is a simple learning project for machine learning creating a crypto application in Python 3
 
-## Frameworks
-* ccxt to get historic data and to connect to a trading platform
-* Tensorflow keras for the machine learning part
-
-## Status 
-* Feature generation part in pretty good shape
-* Linear classifier just running based on Colab examples - requires better understanding to optimize 
-
+The design approach with class hierarchy is explained on the ReadMe start page. 
